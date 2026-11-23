@@ -27,11 +27,11 @@ GKI_PATH=$(getprop $PROP_GKI_PATH)
 # hal_list: the array contains the hal service name.
 #
 # note: all arrays should have the same size.
-vendor_list=('goodix' 'fpc')
-kernel_so_list=("/vendor/lib/modules/$GKI_PATH/goodix_fod_mmi.ko" "/vendor/lib/modules/$GKI_PATH/fpc1020_mmi.ko")
-kernel_so_name_list=("goodix_fod_mmi.ko" "fpc1020_mmi.ko")
-dev_node_list=("/dev/goodix_fp" "/sys/class/fingerprint/fpc1020/irq")
-hal_list=('goodix_hal' 'fps_hal')
+vendor_list=('fpc' 'egis')
+kernel_so_list=("/vendor/lib/modules/$GKI_PATH/fpc1020_mmi.ko" "/vendor/lib/modules/$GKI_PATH/rbs_fps_mmi.ko")
+kernel_so_name_list=("fpc1020_mmi.ko" "rbs_fps_mmi.ko")
+dev_node_list=("/sys/class/fingerprint/fpc1020/irq" "/dev/esfp0")
+hal_list=('fps_hal' 'ets_hal')
 last_vendor_index=`expr ${#vendor_list[@]} - 1`
 vendor_list_size=${#vendor_list[@]}
 
