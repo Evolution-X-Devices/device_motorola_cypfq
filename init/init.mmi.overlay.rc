@@ -1,3 +1,5 @@
+import /vendor/etc/init/hw/init.vendor.st21nfc.rc
+
 on post-fs-data
     # fm conttrol intf
     chown system system /sys/devices/platform/soc/soc:fm_wcn39x0/elna_en
